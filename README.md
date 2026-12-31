@@ -1,67 +1,68 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:190000,35:5A0000,70:9B111E,100:DC143C&height=230&section=header&text=Dhruv%20Kashyap&fontSize=58&fontColor=FFFFFF&fontAlignY=37&animation=fadeIn&desc=SOFTWARE%20%7C%20SYSTEMS%20%7C%20CURIOSITY&descSize=14&descAlignY=58&descColor=FFD9DE" alt="Crimson animated header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:252525,75:555555,100:AAAAAA&height=240&section=header&text=Dhruv%20Kashyap&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20%7C%20AI&descSize=15&descAlignY=60&descColor=E0E0E0" alt="Animated monochrome header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=850&color=DC143C&center=true&vCenter=true&width=800&lines=Curious+by+default.;I+turn+ideas+into+working+software.;Learn.+Build.+Refine.+Repeat.;Always+exploring+what%27s+next." alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=700&color=FFFFFF&center=true&vCenter=true&width=850&height=50&lines=Engineering+Scalable+Software.;Building+Intelligent+Systems.;Turning+Complex+Problems+Into+Solutions.;Always+Learning.+Always+Building." alt="Animated introduction" />
 
-<br />
+<br/><br/>
 
 <a href="https://github.com/dhruv-kashyap47">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=8B0000" alt="Explore GitHub repositories" />
+<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171717" alt="Explore GitHub" />
 </a>
 
 </div>
 
 ---
 
-## `whoami` 🔻
+## `01 / ABOUT`
 
-𝙸 𝚋𝚞𝚒𝚕𝚍 𝚋𝚎𝚢𝚘𝚗𝚍 𝚝𝚑𝚎 𝚑𝚊𝚙𝚙𝚢 𝚙𝚊𝚝𝚑.       
-𝙸 𝚝𝚑𝚒𝚗𝚔 𝚋𝚎𝚢𝚘𝚗𝚍 𝚝𝚑𝚎 𝚘𝚋𝚟𝚒𝚘𝚞𝚜.       
-𝙸 𝚎𝚗𝚐𝚒𝚗𝚎𝚎𝚛 𝚏𝚘𝚛 𝚝𝚑𝚎 𝚠𝚘𝚛𝚕𝚍 𝚋𝚎𝚢𝚘𝚗𝚍 𝚕𝚘𝚌𝚊𝚕𝚑𝚘𝚜𝚝.
+Software engineer focused on full-stack development, backend engineering, and AI-driven applications.
 
+Interested in building scalable systems, solving complex engineering problems, and turning ideas into production-ready products.
 
-## `toolbox` 🧰
+## `02 / TECHNOLOGY STACK`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,typescript,javascript,react,nextjs,nodejs,docker,git,github,linux,vscode&perline=7&theme=dark" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=java,cpp,python,typescript,javascript,react,nextjs,nodejs,fastapi,postgres,redis,docker,git,github,linux&perline=8&theme=dark" alt="Technology stack" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILD-8B0000?style=flat-square" alt="Build badge" />
-  <img src="https://img.shields.io/badge/LEARN-B22222?style=flat-square" alt="Learn badge" />
-  <img src="https://img.shields.io/badge/IMPROVE-DC143C?style=flat-square" alt="Improve badge" />
+<img src="https://img.shields.io/badge/FOCUS-Backend%20Engineering-222222?style=flat-square" alt="Backend Engineering" />
+<img src="https://img.shields.io/badge/FOCUS-Full%20Stack-444444?style=flat-square" alt="Full Stack" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20Engineering-666666?style=flat-square" alt="AI Engineering" />
 </p>
 
-## `engineering_principles` ⚡
+## `03 / ENGINEERING PHILOSOPHY`
 
 ```text
-Build with intent.
-Break with curiosity.
-Fix with precision.
+Understand the problem.
+Design the system.
+Build with precision.
+Improve continuously.
 ```
 
-## `outside_the_terminal` 🌒
+## `04 / CURRENT INTERESTS`
 
-𝙸 𝚕𝚒𝚔𝚎 𝚎𝚡𝚙𝚕𝚘𝚛𝚒𝚗𝚐 𝚗𝚎𝚠 𝚒𝚍𝚎𝚊𝚜, 𝚕𝚎𝚊𝚛𝚗𝚒𝚗𝚐 𝚑𝚘𝚠 𝚝𝚎𝚌𝚑𝚗𝚘𝚕𝚘𝚐𝚢 𝚏𝚒𝚝𝚜 𝚝𝚘𝚐𝚎𝚝𝚑𝚎𝚛, 𝚊𝚗𝚍 𝚏𝚒𝚗𝚍𝚒𝚗𝚐 𝚋𝚎𝚝𝚝𝚎𝚛 𝚠𝚊𝚢𝚜 𝚝𝚘 𝚋𝚞𝚒𝚕𝚍 𝚝𝚑𝚒𝚗𝚐𝚜. 𝚃𝚑𝚎 𝚐𝚘𝚊𝚕 𝚒𝚜 𝚗𝚘𝚝 𝚓𝚞𝚜𝚝 𝚝𝚘 𝚖𝚊𝚔𝚎 𝚌𝚘𝚍𝚎 𝚛𝚞𝚗, 𝚒𝚝'𝚜 𝚝𝚘 𝚞𝚗𝚍𝚎𝚛𝚜𝚝𝚊𝚗𝚍 𝚝𝚑𝚎 𝚜𝚢𝚜𝚝𝚎𝚖 𝚋𝚎𝚑𝚒𝚗𝚍 𝚒𝚝.
+- Distributed systems and backend architecture
+- Generative AI and agentic systems
+- Full-stack product engineering
+- Performance, scalability and reliability
 
-## `explore` 📂
-
-**Want to see what I'm building?** Explore my repositories below. You'll find the projects, experiments, and ideas I'm working through.
+## `05 / PROJECTS & EXPERIMENTS`
 
 <p align="center">
-  <a href="https://github.com/dhruv-kashyap47?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
-  </a>
+<a href="https://github.com/dhruv-kashyap47?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171717" alt="Explore all repositories" />
+</a>
 </p>
 
 ---
 
 <div align="center">
 
-### `while (curious) { learn(); build(); improve(); }`
+### `BUILD. ENGINEER. EVOLVE.`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,50:8B0000,100:190000&height=110&section=footer" alt="Crimson footer" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:AAAAAA,40:555555,100:000000&height=130&section=footer&animation=twinkling" alt="Animated monochrome footer" />
 
 </div>
